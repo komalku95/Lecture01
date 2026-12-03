@@ -1,16 +1,12 @@
-# This is a sample Python script.
+class car:
+    count = 0
+    def __init__(self,name,price,weight,color):
+        self.name = name
+        self.price = price
+        self.weight = weight
+        self.color = color
+        car.count += 1
 
-# Press Shift+F10 to execute it or replace it with your code.
-# Press Double Shift to search everywhere for classes, files, tool windows, actions, and settings.
+    def
 
-
-def print_hi(name):
-    # Use a breakpoint in the code line below to debug your script.
-    print(f'Hi, {name}')  # Press Ctrl+F8 to toggle the breakpoint.
-
-
-# Press the green button in the gutter to run the script.
-if __name__ == '__main__':
-    print_hi('PyCharm')
-
-# See PyCharm help at https://www.jetbrains.com/help/pycharm/
+        car1 = car(toyato,)
